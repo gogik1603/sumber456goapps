@@ -11,12 +11,12 @@ object AppConfig {
     // 1. UBAH LINK WEBSITE DI SINI
     // =========================================================================
     // Masukkan URL website Anda (harus diawali dengan https:// atau http://)
-    const val WEB_URL: String = "https://google.com"
+    const val WEB_URL: String = "https://sites.google.com/view/sumber456goapps"
 
     // =========================================================================
     // 2. JUDUL APLIKASI
     // =========================================================================
-    const val APP_TITLE: String = "Web To App"
+    const val APP_TITLE: String = "Sumber456GoApps"
 
     // =========================================================================
     // 3. PENGATURAN TAMPILAN & FITUR
